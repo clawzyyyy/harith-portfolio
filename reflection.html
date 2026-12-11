@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reflection | My Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+<!-- NAVIGATION BAR -->
+<header class="navbar">
+
+    <a href="index.html" class="logo">PORTFOLIO.</a>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="biodata.html">Biodata</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="family.html">Family</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reflection.html" class="active">Reflection</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<main>
+
+    <!-- PAGE HEADER -->
+    <section class="page-header">
+        <p class="section-label">A LITTLE MORE ABOUT ME</p>
+        <h1>Reflection</h1>
+        <p>
+            A collection of personal thoughts, favourite things
+            and little details that make me who I am.
+        </p>
+    </section>
+
+
+    <!-- PERSONAL REFLECTION -->
+    <section class="content-section reflection-intro">
+
+        <p class="section-label">01 — PERSONAL REFLECTION</p>
+
+        <h2>My Journey, My Growth</h2>
+
+        <p class="reflection-description">
+            Throughout my diploma journey, I have experienced many
+            moments that have helped me grow both personally and
+            professionally. From taking part in theatre as a main
+            character to learning about instrument handling and
+            participating in different programmes, every experience
+            has taught me something meaningful. There were challenges
+            along the way, but each one helped me become more confident,
+            independent and willing to explore new things. Looking back,
+            I realise that these experiences are not just memories,
+            but valuable lessons that I will carry with me into the future.
+        </p>
+
+    </section>
+
+
+    
+<!-- FAVOURITE SONGS -->
+<section class="content-section additional-section">
+
+    <p class="section-label">02 — MY PLAYLIST</p>
+    <h2>Favourite Songs</h2>
+
+    <p class="additional-description">
+        A collection of songs that I never get tired of listening to.
+    </p>
+
+    <div class="spotify-player">
+
+        <div class="spotify-artwork">
+            <img id="fav-cover" src="images/song1.jpg" alt="Song artwork">
+        </div>
+
+        <div class="spotify-content">
+
+            <div class="spotify-song-info">
+                <span class="additional-tag">NOW PLAYING</span>
+                <h3 id="fav-title">IF YOU</h3>
+                <p id="fav-artist">BIGBANG</p>
+            </div>
+
+            <div class="spotify-controls">
+
+                <button id="fav-prev" aria-label="Previous song">|◀</button>
+
+                <button id="fav-play" aria-label="Play music">▶</button>
+
+                <button id="fav-next" aria-label="Next song">▶|</button>
+
+            </div>
+
+            <div class="spotify-progress">
+                <input type="range" id="fav-seek"
+                       min="0" max="100" value="0">
+
+                <div class="spotify-time">
+                    <span id="fav-current">0:00</span>
+                    <span id="fav-duration">0:00</span>
+                </div>
+            </div>
+
+            <div class="spotify-playlist">
+                <button class="spotify-track active" data-track="0">
+                    <span>01</span>
+                    <span>IF YOU — BIGBANG</span>
+                </button>
+
+                <button class="spotify-track" data-track="1">
+                    <span>02</span>
+                    <span>A Man Who Can Be Moved</span>
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <audio id="fav-audio" preload="metadata">
+        <source src="audio/if-you.mp3" type="audio/mpeg">
+    </audio>
+
+</section>
+
+
+
+    
+<!-- FAVOURITE MOVIES -->
+<section class="content-section additional-section">
+    <p class="section-label">03 — MY WATCHLIST</p>
+    <h2>Favourite Movies</h2>
+    <p class="additional-description">
+        Stories that capture my attention and leave a lasting impression.
+    </p>
+
+    <div class="movie-grid">
+
+        <!-- MOVIE 1 -->
+        <div class="movie-card">
+            <div class="movie-poster">
+                <img src="images/peaky-blinders.jpg"
+                     alt="Peaky Blinders poster">
+                <span class="movie-number">01</span>
+            </div>
+
+            <div class="movie-info">
+                <span class="additional-tag">TV SERIES</span>
+                <h3>Peaky Blinders</h3>
+                <p>
+                    A gripping story filled with ambition, loyalty,
+                    power and unforgettable characters.
+                </p>
+            </div>
+        </div>
+
+        <!-- MOVIE 2 -->
+        <div class="movie-card">
+            <div class="movie-poster">
+                <img src="images/liverpool-miracle.jpg"
+                     alt="Liverpool Miracle of Istanbul poster">
+                <span class="movie-number">02</span>
+            </div>
+
+            <div class="movie-info">
+                <span class="additional-tag">DOCUMENTARY</span>
+                <h3>Untold: Liverpool's Miracle of Istanbul</h3>
+                <p>
+                    An inspiring football story about determination,
+                    belief and one unforgettable comeback.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+   
+<!-- THINGS I LIKE -->
+<section class="content-section additional-section">
+    <p class="section-label">04 — MY PERSONAL INTERESTS</p>
+    <h2>Things I Like</h2>
+    <p class="additional-description">
+        Little things that bring inspiration, happiness and meaning to my everyday life.
+    </p>
+
+    <div class="interests-grid">
+
+        <div class="interest-card">
+            <span class="interest-number">01</span>
+            <div class="interest-icon">🎬</div>
+            <h3>Watching Movies</h3>
+            <p>Enjoying different stories, characters and genres.</p>
+        </div>
+
+        <div class="interest-card">
+            <span class="interest-number">02</span>
+            <div class="interest-icon">♫</div>
+            <h3>Listening to Music</h3>
+            <p>Finding comfort and inspiration through music.</p>
+        </div>
+
+        <div class="interest-card">
+            <span class="interest-number">03</span>
+            <div class="interest-icon">📷</div>
+            <h3>Photography</h3>
+            <p>Capturing moments and keeping memories alive.</p>
+        </div>
+
+        <div class="interest-card">
+            <span class="interest-number">04</span>
+            <div class="interest-icon">🎭</div>
+            <h3>Theatre & Arts</h3>
+            <p>Exploring creativity through performance and art.</p>
+        </div>
+
+    </div>
+</section>
+
+
+
+    <!-- ENDING -->
+    <section class="reflection-ending">
+
+        <p class="section-label">05 — THE NEXT CHAPTER</p>
+
+        <h2>This Is Only The Beginning.</h2>
+
+        <p>
+            There is still so much to experience, discover and learn.
+            I look forward to the memories I have yet to create
+            and the person I am still becoming.
+        </p>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <div class="footer-main">
+
+        <p class="footer-credit">
+            Designed & Developed by <span>Harith</span>
+        </p>
+
+        <p class="footer-copyright">
+            © 2026 Personal Portfolio. All Rights Reserved.
+        </p>
+
+        <p class="footer-project">
+            Created for IMD318 Individual Project.
+        </p>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <span>Last Updated: December 2026</span>
+
+        <span class="footer-status">
+            <span class="status-dot"></span>
+            Portfolio Website
+        </span>
+
+    </div>
+
+</footer>
+
+
+<!-- PREMIUM GLOBAL MUSIC PLAYER -->
+<div class="global-music-player" id="global-music-player">
+
+    <div class="music-top">
+        <span class="music-label">NOW PLAYING</span>
+
+        <button id="music-minimize" aria-label="Minimize player">
+            −
+        </button>
+    </div>
+
+    <div class="music-details">
+
+        <div class="music-artwork">
+            <img src="images/gdragon.jpg" alt="G-Dragon artwork">
+
+            <div class="music-equalizer">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <div class="music-info">
+            <h4>Untitled, 2014</h4>
+            <p>G-Dragon</p>
+            <span class="music-status">PERSONAL FAVOURITE</span>
+        </div>
+
+    </div>
+
+    <div class="music-progress">
+
+        <input type="range" id="music-seek"
+               min="0" max="100" value="0">
+
+        <div class="music-time">
+            <span id="music-current">0:00</span>
+            <span id="music-duration">0:00</span>
+        </div>
+
+    </div>
+
+    <div class="music-controls">
+        <button id="music-toggle" aria-label="Play music">
+            <span id="music-icon">▶</span>
+        </button>
+    </div>
+
+    <audio id="global-audio" preload="auto">
+        <source src="music/untitled-2014.mp3" type="audio/mpeg">
+    </audio>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
